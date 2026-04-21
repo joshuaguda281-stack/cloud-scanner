@@ -1,0 +1,32 @@
+# AI-Powered Cloud Scanner Dependencies
+
+# Core dependencies
+requests>=2.28.0
+
+# AWS SDK (optional)
+boto3>=1.26.0
+
+# Azure SDK (optional)
+azure-identity>=1.12.0
+azure-mgmt-resource>=23.0.0
+azure-mgmt-storage>=21.0.0
+azure-mgmt-network>=25.0.0
+
+# GCP SDK (optional)
+google-cloud-storage>=2.9.0
+google-cloud-resource-manager>=1.10.0
+
+# AI/ML dependencies (optional but recommended)
+numpy>=1.21.0
+scikit-learn>=1.0.0
+
+# OpenAI integration (optional)
+openai>=0.27.0
+
+# Installation:
+# pip install -r requirements.txt
+
+# For specific cloud provider only:
+# pip install boto3              # AWS only
+# pip install azure-identity     # Azure only
+# pip install google-cloud-storage  # GCP only

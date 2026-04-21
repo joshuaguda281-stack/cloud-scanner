@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+
+# Reports
+*.json
+cloud_scan_report_*.json
+
+# Credentials (IMPORTANT!)
+.env
+*.pem
+*.key
+*.p12
+credentials.json
+service-account.json
+
+# AWS
+.aws/
+
+# Azure
+.azure/
+
+# GCP
+*.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+venv/
+env/
